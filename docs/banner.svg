@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Gender Image Classifier — cross-platform ML">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="appleG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="320" fill="url(#bg)"/>
+
+  <!-- subtle grid -->
+  <g opacity="0.07" stroke="#94a3b8" stroke-width="1">
+    <path d="M0 80 H1200 M0 160 H1200 M0 240 H1200"/>
+    <path d="M200 0 V320 M400 0 V320 M600 0 V320 M800 0 V320 M1000 0 V320"/>
+  </g>
+
+  <!-- glow blob -->
+  <circle cx="1000" cy="160" r="180" fill="url(#accent)" opacity="0.18" filter="url(#soft)"/>
+
+  <!-- title -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#e2e8f0">
+    <text x="60" y="120" font-size="54" font-weight="800" letter-spacing="-1">Gender Image Classifier</text>
+    <text x="60" y="170" font-size="24" font-weight="500" fill="#94a3b8">macOS · Windows · cross-platform — one model, two pipelines</text>
+
+    <!-- pill row -->
+    <g transform="translate(60,210)" font-size="14" font-weight="600">
+      <g>
+        <rect width="120" height="34" rx="17" fill="#0b1220" stroke="#38bdf8" stroke-width="1.5"/>
+        <text x="60" y="22" text-anchor="middle" fill="#38bdf8">SwiftUI</text>
+      </g>
+      <g transform="translate(132,0)">
+        <rect width="120" height="34" rx="17" fill="#0b1220" stroke="#38bdf8" stroke-width="1.5"/>
+        <text x="60" y="22" text-anchor="middle" fill="#38bdf8">Core ML</text>
+      </g>
+      <g transform="translate(264,0)">
+        <rect width="120" height="34" rx="17" fill="#0b1220" stroke="#a78bfa" stroke-width="1.5"/>
+        <text x="60" y="22" text-anchor="middle" fill="#a78bfa">PyTorch · MPS</text>
+      </g>
+      <g transform="translate(396,0)">
+        <rect width="100" height="34" rx="17" fill="#0b1220" stroke="#a78bfa" stroke-width="1.5"/>
+        <text x="50" y="22" text-anchor="middle" fill="#a78bfa">ONNX</text>
+      </g>
+      <g transform="translate(508,0)">
+        <rect width="140" height="34" rx="17" fill="#0b1220" stroke="#fbbf24" stroke-width="1.5"/>
+        <text x="70" y="22" text-anchor="middle" fill="#fbbf24">MobileNetV3-L</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- right side: stylised inference flow -->
+  <g transform="translate(760,70)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- image card -->
+    <g>
+      <rect x="0" y="0" width="120" height="120" rx="14" fill="#1e293b" stroke="#334155"/>
+      <circle cx="60" cy="50" r="22" fill="#475569"/>
+      <path d="M20 110 Q60 70 100 110 Z" fill="#475569"/>
+      <text x="60" y="138" font-size="11" fill="#94a3b8" text-anchor="middle">input image</text>
+    </g>
+
+    <!-- arrow -->
+    <g transform="translate(140,55)" stroke="url(#accent)" stroke-width="3" fill="none">
+      <line x1="0" y1="5" x2="60" y2="5" stroke-linecap="round"/>
+      <polyline points="50,-3 60,5 50,13" stroke-linejoin="round"/>
+    </g>
+
+    <!-- model box -->
+    <g transform="translate(220,0)">
+      <rect width="140" height="120" rx="14" fill="url(#appleG)" opacity="0.95"/>
+      <text x="70" y="50" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">MobileNetV3</text>
+      <text x="70" y="70" font-size="11" fill="#334155" text-anchor="middle">fine-tuned</text>
+      <text x="70" y="92" font-size="10" fill="#475569" text-anchor="middle">.mlmodel · .onnx</text>
+    </g>
+
+    <!-- arrow -->
+    <g transform="translate(380,55)" stroke="url(#accent)" stroke-width="3" fill="none">
+      <line x1="0" y1="5" x2="40" y2="5" stroke-linecap="round"/>
+      <polyline points="30,-3 40,5 30,13" stroke-linejoin="round"/>
+    </g>
+
+    <!-- result -->
+    <g transform="translate(440,0)">
+      <rect width="0" height="0"/>
+      <g>
+        <rect x="-10" y="20" width="0" height="0"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- footer line -->
+  <rect x="0" y="316" width="1200" height="4" fill="url(#accent)"/>
+</svg>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" role="img" aria-label="Architecture: two pipelines, one task">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="appleP" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0a84ff"/>
+      <stop offset="100%" stop-color="#5e5ce6"/>
+    </linearGradient>
+    <linearGradient id="onnxP" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1100" height="500" fill="url(#bg2)"/>
+
+  <!-- title -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#0f172a">
+    <text x="550" y="46" font-size="22" font-weight="800" text-anchor="middle">One Dataset → Two Production Pipelines</text>
+    <text x="550" y="70" font-size="13" font-weight="500" fill="#64748b" text-anchor="middle">male / female · ~1,558 images · trained on Apple Silicon (MPS)</text>
+  </g>
+
+  <!-- shared dataset -->
+  <g transform="translate(440,100)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect width="220" height="70" rx="12" fill="#0f172a"/>
+    <text x="110" y="32" font-size="14" font-weight="700" fill="#f1f5f9" text-anchor="middle">dataset/</text>
+    <text x="110" y="52" font-size="11" fill="#94a3b8" text-anchor="middle">male/  •  female/</text>
+  </g>
+
+  <!-- branching arrows -->
+  <g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arr)">
+    <path d="M500 170 Q360 200 280 240"/>
+    <path d="M600 170 Q740 200 820 240"/>
+  </g>
+
+  <!-- Apple pipeline -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="80" y="240" width="400" height="220" rx="14" fill="#ffffff" stroke="#dbeafe" stroke-width="2"/>
+    <rect x="80" y="240" width="400" height="42" rx="14" fill="url(#appleP)"/>
+    <rect x="80" y="268" width="400" height="14" fill="url(#appleP)"/>
+    <text x="280" y="268" font-size="14" font-weight="700" fill="white" text-anchor="middle">Apple-native path</text>
+
+    <g transform="translate(100,300)" font-size="12" fill="#1c1c1e">
+      <!-- step boxes -->
+      <g>
+        <rect width="160" height="44" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+        <text x="80" y="20" font-weight="700" text-anchor="middle">Create ML</text>
+        <text x="80" y="36" font-size="10" fill="#475569" text-anchor="middle">.mlproj training</text>
+      </g>
+      <g transform="translate(200,0)">
+        <rect width="160" height="44" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+        <text x="80" y="20" font-weight="700" text-anchor="middle">genderclass4</text>
+        <text x="80" y="36" font-size="10" fill="#475569" text-anchor="middle">.mlmodel</text>
+      </g>
+      <g transform="translate(0,64)">
+        <rect width="160" height="44" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+        <text x="80" y="20" font-weight="700" text-anchor="middle">Vision + Core ML</text>
+        <text x="80" y="36" font-size="10" fill="#475569" text-anchor="middle">auto-resize · normalise</text>
+      </g>
+      <g transform="translate(200,64)">
+        <rect width="160" height="44" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+        <text x="80" y="20" font-weight="700" text-anchor="middle">SwiftUI app</text>
+        <text x="80" y="36" font-size="10" fill="#475569" text-anchor="middle">PDF · CSV export</text>
+      </g>
+
+      <!-- arrows between -->
+      <g stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arr)">
+        <line x1="160" y1="22" x2="200" y2="22"/>
+        <line x1="80"  y1="44" x2="80"  y2="64"/>
+        <line x1="160" y1="86" x2="200" y2="86"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ONNX pipeline -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="620" y="240" width="400" height="220" rx="14" fill="#ffffff" stroke="#fbcfe8" stroke-width="2"/>
+    <rect x="620" y="240" width="400" height="42" rx="14" fill="url(#onnxP)"/>
+    <rect x="620" y="268" width="400" height="14" fill="url(#onnxP)"/>
+    <text x="820" y="268" font-size="14" font-weight="700" fill="white" text-anchor="middle">Cross-platform path</text>
+
+    <g transform="translate(640,300)" font-size="12" fill="#1c1c1e">
+      <g>
+        <rect width="160" height="44" rx="8" fill="#fdf4ff" stroke="#f5d0fe"/>
+        <text x="80" y="20" font-weight="700" text-anchor="middle">PyTorch · MPS</text>
+        <text x="80" y="36" font-size="10" fill="#475569" text-anchor="middle">MobileNetV3-L fine-tune</text>
+      </g>
+      <g transform="translate(200,0)">
+        <rect width="160" height="44" rx="8" fill="#fdf4ff" stroke="#f5d0fe"/>
+        <text x="80" y="20" font-weight="700" text-anchor="middle">strong aug</text>
+        <text x="80" y="36" font-size="10" fill="#475569" text-anchor="middle">crop · flip · color · noise</text>
+      </g>
+      <g transform="translate(0,64)">
+        <rect width="160" height="44" rx="8" fill="#fdf4ff" stroke="#f5d0fe"/>
+        <text x="80" y="20" font-weight="700" text-anchor="middle">ONNX export</text>
+        <text x="80" y="36" font-size="10" fill="#475569" text-anchor="middle">dynamic batch · metadata</text>
+      </g>
+      <g transform="translate(200,64)">
+        <rect width="160" height="44" rx="8" fill="#fdf4ff" stroke="#f5d0fe"/>
+        <text x="80" y="20" font-weight="700" text-anchor="middle">ONNX Runtime</text>
+        <text x="80" y="36" font-size="10" fill="#475569" text-anchor="middle">Windows · Linux · web</text>
+      </g>
+
+      <g stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arr)">
+        <line x1="160" y1="22" x2="200" y2="22"/>
+        <line x1="80"  y1="44" x2="80"  y2="64"/>
+        <line x1="160" y1="86" x2="200" y2="86"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.svg" alt="Gender Image Classifier — cross-platform ML" width="100%">
+</p>
+
 # Gender Image Classifier — Cross-Platform (macOS + Windows)
 
 A binary (male / female) image classifier trained on Apple Silicon, shipped two ways:
@@ -45,6 +49,18 @@ ImgClass_Gender/
 | App | SwiftUI (macOS 26 SDK, `@Observable`) | Designed to load in a Windows app |
 
 ---
+
+## Architecture
+
+<p align="center">
+  <img src="docs/architecture.svg" alt="Two-pipeline architecture" width="100%">
+</p>
+
+## macOS App
+
+<p align="center">
+  <img src="docs/app-mockup.svg" alt="GenderClassifier macOS app — upload, classify, export PDF/CSV" width="100%">
+</p>
 
 ## How It Works
 
