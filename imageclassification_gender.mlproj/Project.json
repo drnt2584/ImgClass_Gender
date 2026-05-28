@@ -1,0 +1,29 @@
+{
+  "activityEntities" : [
+    "projectCreated",
+    [
+      {
+        "createdDate" : "2026-05-28T15:57:44Z",
+        "event" : "projectCreated",
+        "id" : "F0E04F44-8137-45F9-B1F8-00669C4798A2",
+        "subtitle" : "imageclassification_gender",
+        "title" : "Project Created"
+      }
+    ]
+  ],
+  "authorName" : "Dr Nicco",
+  "createdDate" : "2026-05-28T15:57:44Z",
+  "description" : "",
+  "id" : "BFD28D1F-9F3E-41F6-8F05-714010A55D8E",
+  "license" : "",
+  "location" : "",
+  "modifiedDate" : "2026-05-28T15:57:44Z",
+  "projectName" : "imageclassification_gender",
+  "settingsEntity" : {
+    "snapshotOnExtendTraining" : true,
+    "snapshotOnResumeTraining" : false
+  },
+  "taskType" : "imageClassifier",
+  "title" : "Image Classification",
+  "version" : "1.1"
+}

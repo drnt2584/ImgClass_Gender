@@ -1,0 +1,11 @@
+# Training + ONNX export (run on macOS, Apple Silicon)
+torch>=2.3
+torchvision>=0.18
+
+# ONNX tooling
+onnx>=1.16
+onnxruntime>=1.18
+
+# Image I/O
+Pillow>=10.0
+numpy>=1.26
