@@ -108,3 +108,4 @@ Open `GenderClassifier/GenderClassifier.xcodeproj` in Xcode → ⌘R.
 - The ONNX export uses a dynamic batch axis (`{0: "batch"}`) so a future Windows app can classify singles or batches.
 
 See [`PORTFOLIO.md`](./PORTFOLIO.md) for the short case-study version.
+# ImgClass_Gender
